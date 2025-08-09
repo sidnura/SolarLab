@@ -1,0 +1,230 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%) no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+  transition: background 0.5s ease;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 30px;
+}
+
+.search-box {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+#city-input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px 0 0 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+button {
+  padding: 12px;
+  border: none;
+  background-color: #3498db;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+#search-btn {
+  border-radius: 0;
+  width: 46px;
+}
+
+#geolocation-btn {
+  border-radius: 0 8px 8px 0;
+  width: 46px;
+}
+
+#search-btn i,
+#geolocation-btn i {
+  margin: 0;
+  font-size: 18px;
+}
+
+.autocomplete-results {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+  display: none;
+}
+
+.autocomplete-item {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.autocomplete-item:hover {
+  background-color: #f1f1f1;
+}
+
+.saved-locations {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+#saved-locations {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+#clear-history-btn {
+  padding: 10px 15px;
+  border: none;
+  background-color: #e74c3c;
+  color: white;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+#clear-history-btn:hover {
+  background-color: #c0392b;
+}
+
+.weather-container {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.weather-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Обновленные стили для основных показателей с рамками */
+.weather-details {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+.weather-details div {
+  flex: 1;
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.weather-details i {
+  font-size: 16px;
+  margin-right: 5px;
+}
+
+.temp {
+  color: #e74c3c;
+}
+
+.humidity {
+  color: #3498db;
+}
+
+.wind {
+  color: #9b59b6;
+}
+
+/* Стили для дополнительной информации */
+.weather-additional {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.weather-additional-item {
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  text-align: center;
+  font-size: 13px;
+}
+
+.weather-additional-item i {
+  margin-right: 5px;
+  font-size: 14px;
+}
+
+.pressure {
+  color: #27ae60;
+}
+
+.visibility {
+  color: #f39c12;
+}
+
+.clouds {
+  color: #8e44ad;
+}
+
+.sunrise-sunset {
+  color: #e67e22;
+}
+
+.feels-like {
+  color: #c0392b;
+}
+
+.map-container {
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.error-message {
+  color: #e74c3c;
+  text-align: center;
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #fadbd8;
+  border-radius: 5px;
+}
+
+.hidden {
+  display: none;
+}
+
+i {
+  margin-right: 8px;
+}
