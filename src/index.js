@@ -119,6 +119,7 @@ function showAutocompleteResults(suggestions) {
     item.addEventListener('click', () => {
       cityInput.value = suggestion.value;
 
+      console.log(suggestion);
       const city = suggestion.data.city
         || suggestion.data.settlement
         || suggestion.data.city_with_type
