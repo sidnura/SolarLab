@@ -5,7 +5,7 @@ const app = express();
 const PORT = 3000;
 
 // Раздача статических файлов (index.html, index.js, css и т.д.)
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname, 'dist')));
 
 // Чтобы сервер понимал JSON из POST-запросов
 app.use(express.json());
