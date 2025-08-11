@@ -1,9 +1,5 @@
 import { normalizeCityName } from "./utils";
-
-const API_KEYS = {
-  DADATA_API_KEY: '08583bc118959740bcb6a8457b4c75dd348640e3',
-  OPENWEATHER_API_KEY: '8e85752cf40007a571315a91a9278461'
-};
+import { API_KEYS } from './constants';
 
 export class ApiService {
   /**
@@ -43,6 +39,7 @@ export class ApiService {
 
       return { city, countryCode };
     } catch (error) {
+      debugger;
       console.error('Ошибка очистки адреса:', error);
       return { city: input, countryCode: '' };
     }
